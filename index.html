@@ -99,5 +99,22 @@ function koleksiyonaGit() {
   });
 }
 </script>
+  <div id="sepetim" style="color:white; background:#222; padding:20px;">
+  <h2>ALIŞVERİŞ SEPETİ</h2>
+  <p>Sepetteki ürün: <span id="adet">0</span></p>
+  </div>
+  <script>
+let sepetAdet = 0;
+
+function sepeteEkle() {
+  sepetAdet++;
+  document.getElementById("adet").textContent = sepetAdet;
+}
+
+function sepettenCikar() {
+  if (sepetAdet > 0) sepetAdet--;
+  document.getElementById("adet").textContent = sepetAdet;
+}
+  </script>
 </body>
 </html>
